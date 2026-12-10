@@ -1,6 +1,6 @@
 id=n30a_performance_engine
 name=N30A Performance Engine (RMX3171)
-version=v1.0
-versionCode=1
+version=v2.0
+versionCode=2
 author=omi4real (GitHub: @omi4real)
-description=Kernel Schedutil latency reduction (500us), MediaTek GED GPU smart boost, eMMC 5.1 deadline I/O, ZRAM thrashing reduction, and 180Hz touch polling engine for Realme Narzo 30A (RMX3171).
+description=Full-stack RMX3171 performance, fluidity & reliability engine: unlocked 299-1000MHz Mali-G52 GPU DVFS, fixed PowerHAL & PPM, 1ms SurfaceFlinger VSync pacing, Android 10 PSI LMKD, dynamic 75% LZ4 ZRAM, tuned EAS/Schedutil/SchedTune/Cpusets, eMMC 5.1 Deadline 256KB I/O, 180Hz touch, and zero-overhead screen-aware watchdogs.

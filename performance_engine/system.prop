@@ -1,0 +1,64 @@
+# N30A Performance Engine v2.0 (RMX3171) System Properties
+
+# SurfaceFlinger 60Hz VSync Phase Offsets (eliminates 4ms app-to-SF collision of stock 2ms/6ms)
+ro.surface_flinger.vsync_event_phase_offset_ns=1000000
+ro.surface_flinger.vsync_sf_event_phase_offset_ns=1000000
+debug.sf.early_app_phase_offset_ns=1000000
+debug.sf.early_phase_offset_ns=1000000
+debug.sf.early_gl_phase_offset_ns=3000000
+debug.sf.early_gl_app_phase_offset_ns=15000000
+debug.sf.latch_unsignaled=1
+debug.sf.disable_backpressure=1
+
+# HWUI / Skia OpenGL Pipeline
+debug.hwui.skip_empty_damage=true
+debug.hwui.use_buffer_age=true
+debug.hwui.use_partial_updates=true
+renderthread.skia.reduceopstasksplitting=true
+
+# Android 10 LMKD Modern PSI Mode (verified via /system/bin/lmkd)
+ro.lmk.use_psi=true
+ro.lmk.use_minfree_levels=false
+ro.lmk.low=1001
+ro.lmk.medium=800
+ro.lmk.critical=0
+ro.lmk.critical_upgrade=true
+ro.lmk.upgrade_pressure=40
+ro.lmk.downgrade_pressure=60
+ro.lmk.kill_heaviest_task=true
+ro.lmk.kill_timeout_ms=100
+ro.lmk.swap_free_low_percentage=15
+
+# ART / Dalvik JIT Profiles & GC Fluidity (dalvik.vm.isa.* preserved untouched)
+dalvik.vm.usejit=true
+dalvik.vm.usejitprofiles=true
+dalvik.vm.heapminfree=2m
+dalvik.vm.heapmaxfree=8m
+dalvik.vm.heaptargetutilization=0.75
+dalvik.vm.dex2oat-threads=4
+dalvik.vm.boot-dex2oat-threads=6
+pm.dexopt.install=speed-profile
+pm.dexopt.bg-dexopt=speed-profile
+
+# Suppress Excessive Telephony / Vendor Debug Logcat Spam (preserves W/E/F logs)
+persist.vendor.log.tel_dbg=0
+persist.vendor.logmuch=false
+persist.log.tag.AT=W
+persist.log.tag.RILC=W
+persist.log.tag.DCT=W
+persist.log.tag.RfxRoot=W
+persist.log.tag.RfxMainThread=W
+persist.log.tag.RfxHandlerMgr=W
+persist.log.tag.RfxRilAdapter=W
+persist.log.tag.RmcNwHdlr=W
+persist.log.tag.GsmCdmaPhone=W
+persist.log.tag.ImsService=W
+persist.log.tag.MtkRILJ=W
+persist.log.tag.MtkRadioInd=W
+persist.log.tag.MtkRadioResp=W
+persist.log.tag.MtkGsmCdmaPhone=W
+persist.log.tag.MtkImsManager=W
+persist.log.tag.MtkImsService=W
+persist.log.tag.MtkGsmCdmaConn=W
+persist.log.tag.MtkPhoneNotifr=W
+persist.log.tag.MtkSIMRecords=W

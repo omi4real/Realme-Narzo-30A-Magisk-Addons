@@ -1,0 +1,45 @@
+allow init system_file file execute_no_trans
+allow init system_server binder { call transfer }
+allow system_server init binder call
+allow init surfaceflinger binder call
+allow surfaceflinger init fifo_file write
+allow system_server init fifo_file write
+allow toolbox init fifo_file { read write getattr }
+allow toolbox init dir search
+allow toolbox init file read
+allow toolbox proc_tp dir search
+allow toolbox proc_tp file { read open }
+allow toolbox sysfs_ged dir search
+allow toolbox sysfs_ged file { read open }
+allow toolbox debugfs_fpsgo dir search
+allow toolbox debugfs_fpsgo file { read open }
+allow toolbox proc_cpufreq dir search
+allow toolbox proc_cpufreq file { read open }
+allow zygote zygote packet_socket read
+allow zygote zygote netlink_route_socket read
+allow init sysfs_leds dir search
+allow init sysfs_leds file { read open getattr }
+allow toolbox sysfs_leds dir search
+allow toolbox sysfs_leds file { read open getattr }
+allow init app_data_file dir search
+allow init app_data_file file { read open getattr }
+allow init hwservicemanager binder call
+allow system_server zygote binder call
+allow toolbox init file open
+allow toolbox kernel dir search
+allow toolbox kernel file { read open }
+allow init proc_tp dir search
+allow init proc_tp file { read open getattr write }
+allow init proc_gpufreq dir search
+allow init proc_gpufreq file { read open getattr write }
+allow init proc_cpufreq dir search
+allow init proc_cpufreq file { read open getattr write }
+allow init proc_ppm dir search
+allow init proc_ppm file { read open getattr write }
+allow init sysfs_ged dir search
+allow init sysfs_ged file { read open getattr write }
+allow init sysfs_devices_system_cpu dir search
+allow init sysfs_devices_system_cpu file { read open getattr write }
+allow init cgroup dir search
+allow init cgroup file { read open getattr write }
+allow platform_app default_prop property_service set
